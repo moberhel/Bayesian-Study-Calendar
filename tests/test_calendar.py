@@ -1,4 +1,5 @@
 import datetime as dt
+import pytest
 from study_planner.calendars import LocalICSCalendar, Event, apply_action, HOURS
 from study_planner.calendars.base import free_slots, DAY_START, DAY_END
 
@@ -23,6 +24,26 @@ def test_free_slots_stay_in_window_and_avoid_busy_time():
     assert slots[0][0] == at(DAY_START) and slots[-1][1] == at(DAY_END)
     for s, e in slots:
         assert not (s < at(12) and e > at(10)) and not (s < at(17) and e > at(15))
+
+
+def test_custom_availability_window_limits_study_blocks():
+    cal = LocalICSCalendar()
+    available_from, available_until = dt.time(17), dt.time(21)
+    slots = free_slots(cal, DAY, available_from, available_until)
+    assert slots == [(at(17), at(21))]
+
+    blocks = apply_action(
+        cal, DAY, "Moderate3h", ["Inference"], "Exam", "why",
+        available_from, available_until,
+    )
+    assert len(blocks) == 1
+    assert blocks[0].start == at(17) and blocks[0].end == at(20)
+
+
+def test_availability_window_must_have_positive_duration():
+    cal = LocalICSCalendar()
+    with pytest.raises(ValueError, match="available_from must be earlier"):
+        free_slots(cal, DAY, dt.time(21), dt.time(17))
 
 
 def test_study_blocks_never_overlap_existing_events():
@@ -80,10 +101,13 @@ def test_ics_export_is_parseable(tmp_path):
     apply_action(cal, DAY, "Moderate3h", ["Inference"], "Exam", "because")
     path = tmp_path / "out.ics"
     cal.export(str(path))
-    text = path.read_text()
+    content = path.read_bytes()
+    text = content.decode("utf-8")
     assert text.startswith("BEGIN:VCALENDAR") and text.rstrip().endswith("END:VCALENDAR")
     assert text.count("BEGIN:VEVENT") == text.count("END:VEVENT") == len(cal.events)
     assert "SUMMARY:Lecture" in text and "Study block: Inference [Exam]" in text
+    assert content.endswith(b"END:VCALENDAR\r\n")
+    assert b"\r\r\n" not in content
 
 
 def test_google_calendar_reads_all_day_events_and_local_times(monkeypatch):

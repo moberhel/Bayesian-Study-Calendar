@@ -1,196 +1,68 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//bayes-study-planner//EN
-BEGIN:VEVENT
-UID:4c5e755a-f96f-4b41-9774-e3b608fdbb97@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261123T100000
-DTEND:20261123T120000
-SUMMARY:Lecture
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:cc5e5644-ea58-4b03-ac52-e1f154e08f20@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261123T150000
-DTEND:20261123T170000
-SUMMARY:Part-time job
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:926f73a4-7f27-4d0e-8bfe-c8c3d6b8060e@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261123T170000
-DTEND:20261123T220000
-SUMMARY:MANDATORY intense study: Bayes nets, Inference, Utility [CS Exam]
-DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Hard', 'Diff3': 'Hard', 'Quiz': 'Poor', 'DaysLeft': 'Many', 'Stress': 'Low'}. E[U]: Intense5h=52.1, Moderate3h=51.1, Light1h=47.4, Rest=46.6
-END:VEVENT
-BEGIN:VEVENT
-UID:4f8f5ea7-ed10-446e-b196-7458ba9b1ef9@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261124T100000
-DTEND:20261124T120000
-SUMMARY:Lecture
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:ad6de96d-470c-4a72-af38-a4341cd5ffbc@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261124T150000
-DTEND:20261124T170000
-SUMMARY:Part-time job
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:dc2a80c5-b704-4d9d-9bd2-547293bfdfe3@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261124T170000
-DTEND:20261124T220000
-SUMMARY:MANDATORY intense study: Bayes nets, Inference, Utility [CS Exam]
-DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Hard', 'Diff3': 'Hard', 'Quiz': 'Poor', 'DaysLeft': 'Many', 'Stress': 'Low'}. E[U]: Intense5h=52.1, Moderate3h=51.1, Light1h=47.4, Rest=46.6
-END:VEVENT
-BEGIN:VEVENT
-UID:98c22a4c-e3b0-4898-b801-542579bbbc78@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:REST DAY (protected) - CS Exam
-DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Hard', 'Diff3': 'Hard', 'Quiz': 'OK', 'DaysLeft': 'Some', 'Stress': 'High'}. E[U]: Intense5h=49.4, Moderate3h=49.5, Light1h=47.9, Rest=50.4
-END:VEVENT
-BEGIN:VEVENT
-UID:741f73fe-7b49-445c-adc3-ece29ab40104@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261125T100000
-DTEND:20261125T120000
-SUMMARY:Lecture
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:36278f45-ad9b-40c4-89aa-a272bdef05ef@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261125T150000
-DTEND:20261125T170000
-SUMMARY:Part-time job
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:cba8454a-7843-4ca3-830a-70b111602c0a@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261126T100000
-DTEND:20261126T120000
-SUMMARY:Lecture
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:ad927112-1ba9-4568-be73-a3d95945d4a2@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261126T150000
-DTEND:20261126T170000
-SUMMARY:Part-time job
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:475d7925-5abe-469c-aee1-89d7f2196221@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261126T170000
-DTEND:20261126T220000
-SUMMARY:MANDATORY intense study: Bayes nets, Inference, Utility [CS Exam]
-DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Hard', 'Diff3': 'Hard', 'Quiz': 'OK', 'DaysLeft': 'Some', 'Stress': 'Low'}. E[U]: Intense5h=61.8, Moderate3h=60.6, Light1h=56.1, Rest=54.4
-END:VEVENT
-BEGIN:VEVENT
-UID:3324274b-6ff8-4fc3-b187-a2bc8366363d@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:REST DAY (protected) - CS Exam
-DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Hard', 'Diff3': 'Hard', 'Quiz': 'OK', 'DaysLeft': 'Some', 'Stress': 'High'}. E[U]: Intense5h=49.4, Moderate3h=49.5, Light1h=47.9, Rest=50.4
-END:VEVENT
-BEGIN:VEVENT
-UID:9d481de0-bc6b-4465-b896-0466142a7a35@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261127T100000
-DTEND:20261127T120000
-SUMMARY:Lecture
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:56243b3d-6226-43ac-af69-0612b1a28d7d@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261127T150000
-DTEND:20261127T170000
-SUMMARY:Part-time job
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:633532d0-18db-4170-a276-6c183e579a5c@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261128T100000
-DTEND:20261128T120000
-SUMMARY:Lecture
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:7a2b8554-0608-41e6-831d-0cc2d7c6cd62@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261128T150000
-DTEND:20261128T170000
-SUMMARY:Part-time job
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:dfc24e6f-72b6-4a9d-8dd4-16a040d37870@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261128T170000
-DTEND:20261128T220000
-SUMMARY:MANDATORY intense study: Bayes nets, Inference, Utility [CS Exam]
-DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Hard', 'Diff3': 'Hard', 'Quiz': 'OK', 'DaysLeft': 'Some', 'Stress': 'Low'}. E[U]: Intense5h=61.8, Moderate3h=60.6, Light1h=56.1, Rest=54.4
-END:VEVENT
-BEGIN:VEVENT
-UID:d76cadad-5a84-4fd3-bd8e-2917b9213dd2@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261129T100000
-DTEND:20261129T120000
-SUMMARY:Lecture
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:88f6b7ac-1e11-44b9-bf27-f2bcba25487c@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261129T150000
-DTEND:20261129T170000
-SUMMARY:Part-time job
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:7a7d83a8-c65e-4a64-b41b-e1a81618ce12@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261129T170000
-DTEND:20261129T220000
-SUMMARY:MANDATORY intense study: Bayes nets, Inference, Utility [CS Exam]
-DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Hard', 'Diff3': 'Hard', 'Quiz': 'OK', 'DaysLeft': 'Few', 'Stress': 'High'}. E[U]: Intense5h=50.7, Moderate3h=48.9, Light1h=45.4, Rest=46.1
-END:VEVENT
-BEGIN:VEVENT
-UID:43d650d8-3365-4b55-af04-4d1c4b9cea5b@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:REST DAY (protected) - CS Exam
-DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Hard', 'Diff3': 'Hard', 'Quiz': 'Good', 'DaysLeft': 'Few', 'Stress': 'High'}. E[U]: Intense5h=58.6, Moderate3h=60.8, Light1h=60.5, Rest=63.0
-END:VEVENT
-BEGIN:VEVENT
-UID:3d11551c-a38d-40a1-b3fc-612ce68e8169@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261130T100000
-DTEND:20261130T120000
-SUMMARY:Lecture
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:b838e92a-faf2-47c8-8ddf-b1e08c4e86bb@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261130T150000
-DTEND:20261130T170000
-SUMMARY:Part-time job
-DESCRIPTION:
-END:VEVENT
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//bayes-study-planner//EN
+BEGIN:VEVENT
+UID:e9dce9de-3601-41b7-83f7-4008142c74b3@bayes-study-planner
+DTSTAMP:20261201T231108
+DTSTART:20261201T080000
+DTEND:20261201T130000
+SUMMARY:MANDATORY intense study: Bayes nets, Inference, Utility [CS Exam]
+DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Hard', 'Diff3': 'Hard', 'Quiz': 'Poor', 'DaysLeft': 'Many', 'Stress': 'Low'}. E[U]: Intense5h=52.1, Moderate3h=51.1, Light1h=47.4, Rest=46.6
+END:VEVENT
+BEGIN:VEVENT
+UID:371d8edf-de75-4350-8636-e07c3fd9264e@bayes-study-planner
+DTSTAMP:20261201T231108
+DTSTART:20261202T080000
+DTEND:20261202T130000
+SUMMARY:MANDATORY intense study: Bayes nets, Inference, Utility [CS Exam]
+DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Hard', 'Diff3': 'Hard', 'Quiz': 'Poor', 'DaysLeft': 'Many', 'Stress': 'Low'}. E[U]: Intense5h=52.1, Moderate3h=51.1, Light1h=47.4, Rest=46.6
+END:VEVENT
+BEGIN:VEVENT
+UID:eb7da0d8-a5a0-4318-9b65-b3c243ff1555@bayes-study-planner
+DTSTAMP:20261201T231108
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:REST DAY (protected) - CS Exam
+DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Hard', 'Diff3': 'Hard', 'Quiz': 'OK', 'DaysLeft': 'Some', 'Stress': 'High'}. E[U]: Intense5h=49.4, Moderate3h=49.5, Light1h=47.9, Rest=50.4
+END:VEVENT
+BEGIN:VEVENT
+UID:e55316b7-925b-42bc-a689-2444cc3fdd64@bayes-study-planner
+DTSTAMP:20261201T231108
+DTSTART:20261204T080000
+DTEND:20261204T130000
+SUMMARY:MANDATORY intense study: Bayes nets, Inference, Utility [CS Exam]
+DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Hard', 'Diff3': 'Hard', 'Quiz': 'OK', 'DaysLeft': 'Some', 'Stress': 'Low'}. E[U]: Intense5h=61.8, Moderate3h=60.6, Light1h=56.1, Rest=54.4
+END:VEVENT
+BEGIN:VEVENT
+UID:9af92f26-4b58-4535-9c0e-0d8b30e928c9@bayes-study-planner
+DTSTAMP:20261201T231108
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:REST DAY (protected) - CS Exam
+DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Hard', 'Diff3': 'Hard', 'Quiz': 'OK', 'DaysLeft': 'Some', 'Stress': 'High'}. E[U]: Intense5h=49.4, Moderate3h=49.5, Light1h=47.9, Rest=50.4
+END:VEVENT
+BEGIN:VEVENT
+UID:5c49c598-071e-4130-9547-2dffabbd42cc@bayes-study-planner
+DTSTAMP:20261201T231108
+DTSTART:20261206T080000
+DTEND:20261206T130000
+SUMMARY:MANDATORY intense study: Bayes nets, Inference, Utility [CS Exam]
+DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Hard', 'Diff3': 'Hard', 'Quiz': 'OK', 'DaysLeft': 'Some', 'Stress': 'Low'}. E[U]: Intense5h=61.8, Moderate3h=60.6, Light1h=56.1, Rest=54.4
+END:VEVENT
+BEGIN:VEVENT
+UID:0a800c2c-a3c8-4275-854d-e814962feebd@bayes-study-planner
+DTSTAMP:20261201T231108
+DTSTART:20261207T080000
+DTEND:20261207T130000
+SUMMARY:MANDATORY intense study: Bayes nets, Inference, Utility [CS Exam]
+DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Hard', 'Diff3': 'Hard', 'Quiz': 'OK', 'DaysLeft': 'Few', 'Stress': 'High'}. E[U]: Intense5h=50.7, Moderate3h=48.9, Light1h=45.4, Rest=46.1
+END:VEVENT
+BEGIN:VEVENT
+UID:57ec8134-86c3-4dfe-88d1-168f0f8a5d9b@bayes-study-planner
+DTSTAMP:20261201T231108
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:REST DAY (protected) - CS Exam
+DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Hard', 'Diff3': 'Hard', 'Quiz': 'Good', 'DaysLeft': 'Few', 'Stress': 'High'}. E[U]: Intense5h=58.6, Moderate3h=60.8, Light1h=60.5, Rest=63.0
+END:VEVENT
 END:VCALENDAR

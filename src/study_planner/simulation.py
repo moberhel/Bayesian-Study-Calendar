@@ -9,7 +9,8 @@ from dataclasses import dataclass
 import numpy as np
 from .inference import BayesNet
 from .decision import decide
-from .calendars.base import CalendarBackend, apply_action
+from .calendars.base import (CalendarBackend, apply_action, DEFAULT_AVAILABLE_FROM,
+                             DEFAULT_AVAILABLE_UNTIL)
 
 def days_bucket(n: int) -> str:
     return "Few" if n <= 2 else "Some" if n <= 6 else "Many"
@@ -46,14 +47,17 @@ def study_focus(student: Student) -> list[str]:
 
 
 def plan(student: Student, exam_name: str, exam_date: dt.date, today: dt.date,
-         cal: CalendarBackend, bn: BayesNet, verbose=True):
+         cal: CalendarBackend, bn: BayesNet, verbose=True,
+         available_from: dt.time = DEFAULT_AVAILABLE_FROM,
+         available_until: dt.time = DEFAULT_AVAILABLE_UNTIL):
     rows, day = [], today
     while day < exam_date:
         n = (exam_date - day).days
         ev = student.evidence(n)
         d = decide(bn, ev)
         why = (f"Evidence: {ev}. E[U]: " + ", ".join(f"{a}={u:.1f}" for a, u in d.eu.items()))
-        apply_action(cal, day, d.best, study_focus(student), exam_name, why)
+        apply_action(cal, day, d.best, study_focus(student), exam_name, why,
+                     available_from, available_until)
         rows.append((day, n, ev, d, student.progress, student.stress_pts))
         student.step(d.best)
         day += dt.timedelta(days=1)

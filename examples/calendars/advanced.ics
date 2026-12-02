@@ -1,196 +1,68 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//bayes-study-planner//EN
-BEGIN:VEVENT
-UID:be863dcd-24b1-44e9-b09f-6f7eb6385764@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:REST DAY (protected) - CS Exam
-DESCRIPTION:Evidence: {'Diff1': 'Easy', 'Diff2': 'Easy', 'Diff3': 'Easy', 'Quiz': 'Good', 'DaysLeft': 'Many', 'Stress': 'Low'}. E[U]: Intense5h=78.5, Moderate3h=84.3, Light1h=84.7, Rest=85.0
-END:VEVENT
-BEGIN:VEVENT
-UID:5b5d4148-325c-4ecc-9d16-68c4aa73d7e7@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261123T100000
-DTEND:20261123T120000
-SUMMARY:Lecture
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:f1c08ea8-ada1-4804-878a-4e261a54621f@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261123T150000
-DTEND:20261123T170000
-SUMMARY:Part-time job
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:0258ca9b-23c7-4318-abc7-f93eccf7c7ca@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:REST DAY (protected) - CS Exam
-DESCRIPTION:Evidence: {'Diff1': 'Easy', 'Diff2': 'Easy', 'Diff3': 'Easy', 'Quiz': 'Good', 'DaysLeft': 'Many', 'Stress': 'Low'}. E[U]: Intense5h=78.5, Moderate3h=84.3, Light1h=84.7, Rest=85.0
-END:VEVENT
-BEGIN:VEVENT
-UID:96c55624-c57e-4ab4-ae1b-c95227a8baba@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261124T100000
-DTEND:20261124T120000
-SUMMARY:Lecture
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:60e5ead1-2a00-46fc-a8ba-1b58d8072a0e@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261124T150000
-DTEND:20261124T170000
-SUMMARY:Part-time job
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:65d2c7c1-827f-49f5-977e-ea2757c999ce@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:REST DAY (protected) - CS Exam
-DESCRIPTION:Evidence: {'Diff1': 'Easy', 'Diff2': 'Easy', 'Diff3': 'Easy', 'Quiz': 'Good', 'DaysLeft': 'Some', 'Stress': 'Low'}. E[U]: Intense5h=78.5, Moderate3h=83.8, Light1h=84.0, Rest=84.2
-END:VEVENT
-BEGIN:VEVENT
-UID:4364138f-0482-4339-a752-1ee6987a704e@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261125T100000
-DTEND:20261125T120000
-SUMMARY:Lecture
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:50c8f883-5da5-430e-8452-c6bb370b237e@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261125T150000
-DTEND:20261125T170000
-SUMMARY:Part-time job
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:221963e7-091c-491f-a916-1ba648599a84@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:REST DAY (protected) - CS Exam
-DESCRIPTION:Evidence: {'Diff1': 'Easy', 'Diff2': 'Easy', 'Diff3': 'Easy', 'Quiz': 'Good', 'DaysLeft': 'Some', 'Stress': 'Low'}. E[U]: Intense5h=78.5, Moderate3h=83.8, Light1h=84.0, Rest=84.2
-END:VEVENT
-BEGIN:VEVENT
-UID:85b7d241-6db0-4bdf-844d-9a4b435252c3@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261126T100000
-DTEND:20261126T120000
-SUMMARY:Lecture
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:41045b45-71c7-4c1d-945f-c854cfe324e4@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261126T150000
-DTEND:20261126T170000
-SUMMARY:Part-time job
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:9df7b6da-2117-4210-b259-43ec998984bb@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:REST DAY (protected) - CS Exam
-DESCRIPTION:Evidence: {'Diff1': 'Easy', 'Diff2': 'Easy', 'Diff3': 'Easy', 'Quiz': 'Good', 'DaysLeft': 'Some', 'Stress': 'Low'}. E[U]: Intense5h=78.5, Moderate3h=83.8, Light1h=84.0, Rest=84.2
-END:VEVENT
-BEGIN:VEVENT
-UID:bab94a7c-8fdd-41f8-8b1a-693a167b8acb@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261127T100000
-DTEND:20261127T120000
-SUMMARY:Lecture
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:5e34322a-2b3b-4561-b1bb-847695edd101@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261127T150000
-DTEND:20261127T170000
-SUMMARY:Part-time job
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:9e44cfbe-5ea8-4ce6-ab24-5b12dfc7fc2f@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:REST DAY (protected) - CS Exam
-DESCRIPTION:Evidence: {'Diff1': 'Easy', 'Diff2': 'Easy', 'Diff3': 'Easy', 'Quiz': 'Good', 'DaysLeft': 'Some', 'Stress': 'Low'}. E[U]: Intense5h=78.5, Moderate3h=83.8, Light1h=84.0, Rest=84.2
-END:VEVENT
-BEGIN:VEVENT
-UID:2f69558f-998b-4466-babb-e0a24b91de16@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261128T100000
-DTEND:20261128T120000
-SUMMARY:Lecture
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:82553e53-d972-4401-9994-b4dc1f9cfe6b@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261128T150000
-DTEND:20261128T170000
-SUMMARY:Part-time job
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:7505d903-6262-49dd-bad2-7be615d7f708@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261129T100000
-DTEND:20261129T120000
-SUMMARY:Lecture
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:8d502e3e-7a81-457b-aa13-623cc3f8a668@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261129T150000
-DTEND:20261129T170000
-SUMMARY:Part-time job
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:3db4f0d6-c060-42e5-bd2b-731573d8cb6e@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261129T170000
-DTEND:20261129T200000
-SUMMARY:Study block: Bayes nets [CS Exam]
-DESCRIPTION:Evidence: {'Diff1': 'Easy', 'Diff2': 'Easy', 'Diff3': 'Easy', 'Quiz': 'Good', 'DaysLeft': 'Few', 'Stress': 'Low'}. E[U]: Intense5h=78.4, Moderate3h=83.2, Light1h=83.0, Rest=82.9
-END:VEVENT
-BEGIN:VEVENT
-UID:05f6401d-f01f-48e3-a43e-835c4c896a60@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261130T100000
-DTEND:20261130T120000
-SUMMARY:Lecture
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:3d834732-5b61-4699-9d4f-ee191cda6aeb@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261130T150000
-DTEND:20261130T170000
-SUMMARY:Part-time job
-DESCRIPTION:
-END:VEVENT
-BEGIN:VEVENT
-UID:0098b87d-4293-4bc0-a3dc-fca383561043@bayes-study-planner
-DTSTAMP:20261123T153357
-DTSTART:20261130T170000
-DTEND:20261130T200000
-SUMMARY:Study block: Bayes nets [CS Exam]
-DESCRIPTION:Evidence: {'Diff1': 'Easy', 'Diff2': 'Easy', 'Diff3': 'Easy', 'Quiz': 'Good', 'DaysLeft': 'Few', 'Stress': 'Low'}. E[U]: Intense5h=78.4, Moderate3h=83.2, Light1h=83.0, Rest=82.9
-END:VEVENT
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//bayes-study-planner//EN
+BEGIN:VEVENT
+UID:1f521db4-93d3-41d7-9644-b6899e4b326e@bayes-study-planner
+DTSTAMP:20261201T231108
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:REST DAY (protected) - CS Exam
+DESCRIPTION:Evidence: {'Diff1': 'Easy', 'Diff2': 'Easy', 'Diff3': 'Easy', 'Quiz': 'Good', 'DaysLeft': 'Many', 'Stress': 'Low'}. E[U]: Intense5h=78.5, Moderate3h=84.3, Light1h=84.7, Rest=85.0
+END:VEVENT
+BEGIN:VEVENT
+UID:fddcdf09-6247-4a34-9eb1-d9f3ea78af24@bayes-study-planner
+DTSTAMP:20261201T231108
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:REST DAY (protected) - CS Exam
+DESCRIPTION:Evidence: {'Diff1': 'Easy', 'Diff2': 'Easy', 'Diff3': 'Easy', 'Quiz': 'Good', 'DaysLeft': 'Many', 'Stress': 'Low'}. E[U]: Intense5h=78.5, Moderate3h=84.3, Light1h=84.7, Rest=85.0
+END:VEVENT
+BEGIN:VEVENT
+UID:9dc1fae0-94f3-407a-be7a-cadf063fd937@bayes-study-planner
+DTSTAMP:20261201T231108
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:REST DAY (protected) - CS Exam
+DESCRIPTION:Evidence: {'Diff1': 'Easy', 'Diff2': 'Easy', 'Diff3': 'Easy', 'Quiz': 'Good', 'DaysLeft': 'Some', 'Stress': 'Low'}. E[U]: Intense5h=78.5, Moderate3h=83.8, Light1h=84.0, Rest=84.2
+END:VEVENT
+BEGIN:VEVENT
+UID:44c4853d-9162-4d38-b46a-32932b930966@bayes-study-planner
+DTSTAMP:20261201T231108
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:REST DAY (protected) - CS Exam
+DESCRIPTION:Evidence: {'Diff1': 'Easy', 'Diff2': 'Easy', 'Diff3': 'Easy', 'Quiz': 'Good', 'DaysLeft': 'Some', 'Stress': 'Low'}. E[U]: Intense5h=78.5, Moderate3h=83.8, Light1h=84.0, Rest=84.2
+END:VEVENT
+BEGIN:VEVENT
+UID:019fea6a-8a62-4e12-957c-7876582d6e37@bayes-study-planner
+DTSTAMP:20261201T231108
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:REST DAY (protected) - CS Exam
+DESCRIPTION:Evidence: {'Diff1': 'Easy', 'Diff2': 'Easy', 'Diff3': 'Easy', 'Quiz': 'Good', 'DaysLeft': 'Some', 'Stress': 'Low'}. E[U]: Intense5h=78.5, Moderate3h=83.8, Light1h=84.0, Rest=84.2
+END:VEVENT
+BEGIN:VEVENT
+UID:1999efd1-f9c9-4f72-ab0b-31af89fbd70c@bayes-study-planner
+DTSTAMP:20261201T231108
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:REST DAY (protected) - CS Exam
+DESCRIPTION:Evidence: {'Diff1': 'Easy', 'Diff2': 'Easy', 'Diff3': 'Easy', 'Quiz': 'Good', 'DaysLeft': 'Some', 'Stress': 'Low'}. E[U]: Intense5h=78.5, Moderate3h=83.8, Light1h=84.0, Rest=84.2
+END:VEVENT
+BEGIN:VEVENT
+UID:523a100c-a421-4eb7-81b7-548c422a4a33@bayes-study-planner
+DTSTAMP:20261201T231108
+DTSTART:20261207T080000
+DTEND:20261207T110000
+SUMMARY:Study block: Bayes nets [CS Exam]
+DESCRIPTION:Evidence: {'Diff1': 'Easy', 'Diff2': 'Easy', 'Diff3': 'Easy', 'Quiz': 'Good', 'DaysLeft': 'Few', 'Stress': 'Low'}. E[U]: Intense5h=78.4, Moderate3h=83.2, Light1h=83.0, Rest=82.9
+END:VEVENT
+BEGIN:VEVENT
+UID:7850d8a8-ead5-4c61-ba76-e4d6def712c2@bayes-study-planner
+DTSTAMP:20261201T231108
+DTSTART:20261208T080000
+DTEND:20261208T110000
+SUMMARY:Study block: Bayes nets [CS Exam]
+DESCRIPTION:Evidence: {'Diff1': 'Easy', 'Diff2': 'Easy', 'Diff3': 'Easy', 'Quiz': 'Good', 'DaysLeft': 'Few', 'Stress': 'Low'}. E[U]: Intense5h=78.4, Moderate3h=83.2, Light1h=83.0, Rest=82.9
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//bayes-study-planner//EN
+BEGIN:VEVENT
+UID:93d649f5-c2b6-4b42-848e-f5e90b7b48f1@bayes-study-planner
+DTSTAMP:20261201T230321
+DTSTART:20261201T080000
+DTEND:20261201T110000
+SUMMARY:Study block: Concept 1, Concept 3 [Bayesian Networks Exam]
+DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Easy', 'Diff3': 'Hard', 'Quiz': 'OK', 'DaysLeft': 'Many', 'Stress': 'Low'}. E[U]: Intense5h=65.4, Moderate3h=66.5, Light1h=63.8, Rest=62.8
+END:VEVENT
+BEGIN:VEVENT
+UID:b3909492-a4bb-43d6-ab93-06a5f36e28c2@bayes-study-planner
+DTSTAMP:20261201T230321
+DTSTART:20261202T080000
+DTEND:20261202T130000
+SUMMARY:MANDATORY intense study: Concept 1, Concept 3 [Bayesian Networks Exam]
+DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Easy', 'Diff3': 'Hard', 'Quiz': 'OK', 'DaysLeft': 'Some', 'Stress': 'Low'}. E[U]: Intense5h=66.1, Moderate3h=65.9, Light1h=62.0, Rest=60.5
+END:VEVENT
+BEGIN:VEVENT
+UID:da03db79-dca6-4f23-a707-5f8e90b8a6c3@bayes-study-planner
+DTSTAMP:20261201T230321
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:REST DAY (protected) - Bayesian Networks Exam
+DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Easy', 'Diff3': 'Hard', 'Quiz': 'Good', 'DaysLeft': 'Some', 'Stress': 'High'}. E[U]: Intense5h=60.9, Moderate3h=65.9, Light1h=68.0, Rest=72.1
+END:VEVENT
+BEGIN:VEVENT
+UID:5bf9751c-2dd8-4a24-a551-057b3560c57a@bayes-study-planner
+DTSTAMP:20261201T230321
+DTSTART:20261204T080000
+DTEND:20261204T110000
+SUMMARY:Study block: Concept 1, Concept 3 [Bayesian Networks Exam]
+DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Easy', 'Diff3': 'Hard', 'Quiz': 'Good', 'DaysLeft': 'Some', 'Stress': 'Low'}. E[U]: Intense5h=74.3, Moderate3h=77.4, Light1h=75.9, Rest=75.2
+END:VEVENT
+BEGIN:VEVENT
+UID:2f69e3d7-52e8-4303-982a-9affce6bd871@bayes-study-planner
+DTSTAMP:20261201T230321
+DTSTART:20261205T080000
+DTEND:20261205T110000
+SUMMARY:Study block: Concept 1, Concept 3 [Bayesian Networks Exam]
+DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Easy', 'Diff3': 'Hard', 'Quiz': 'Good', 'DaysLeft': 'Some', 'Stress': 'Low'}. E[U]: Intense5h=74.3, Moderate3h=77.4, Light1h=75.9, Rest=75.2
+END:VEVENT
+BEGIN:VEVENT
+UID:ce64410f-a65f-4bef-a998-e7ae97c84f00@bayes-study-planner
+DTSTAMP:20261201T230321
+DTSTART:20261206T080000
+DTEND:20261206T110000
+SUMMARY:Study block: Concept 1, Concept 3 [Bayesian Networks Exam]
+DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Easy', 'Diff3': 'Hard', 'Quiz': 'Good', 'DaysLeft': 'Few', 'Stress': 'Low'}. E[U]: Intense5h=74.3, Moderate3h=76.4, Light1h=74.0, Rest=72.9
+END:VEVENT
+BEGIN:VEVENT
+UID:32911464-a3bc-43af-b27e-163b32f2b508@bayes-study-planner
+DTSTAMP:20261201T230321
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:REST DAY (protected) - Bayesian Networks Exam
+DESCRIPTION:Evidence: {'Diff1': 'Hard', 'Diff2': 'Easy', 'Diff3': 'Hard', 'Quiz': 'Good', 'DaysLeft': 'Few', 'Stress': 'High'}. E[U]: Intense5h=61.4, Moderate3h=65.3, Light1h=66.2, Rest=69.5
+END:VEVENT
+END:VCALENDAR

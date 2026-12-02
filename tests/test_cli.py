@@ -33,15 +33,42 @@ def test_plan_command_accepts_user_inputs_and_writes_ics(tmp_path, capsys):
         "--diff3", "Hard",
         "--quiz", "Poor",
         "--stress", "Low",
+        "--available-from", "18:00",
+        "--available-until", "21:00",
         "--out", str(output),
     ])
 
     text = output.read_text(encoding="utf-8")
     result = capsys.readouterr().out
     assert text.count("BEGIN:VEVENT") == 2
+    assert "DTSTART:20261112T180000" in text
+    assert "DTEND:20261112T210000" in text
     assert "CS Exam" in text
     assert "expected utilities:" in result
     assert "2026-11-12" in result and "2026-11-13" in result
+
+
+def test_plan_rejects_reversed_availability_window(capsys):
+    import pytest
+
+    from study_planner.cli import main
+
+    with pytest.raises(SystemExit) as exc:
+        main([
+            "plan",
+            "--start-date", "2026-11-12",
+            "--exam-date", "2026-11-14",
+            "--diff1", "Hard",
+            "--diff2", "Easy",
+            "--diff3", "Hard",
+            "--quiz", "Poor",
+            "--stress", "Low",
+            "--available-from", "21:00",
+            "--available-until", "17:00",
+        ])
+
+    assert exc.value.code == 2
+    assert "--available-until must be later" in capsys.readouterr().err
 
 
 def test_downloads_folder_uses_linux_xdg_setting(tmp_path, monkeypatch):
@@ -82,3 +109,15 @@ def test_demo_defaults_to_downloads_folder(tmp_path, monkeypatch):
     main(["demo"])
 
     assert captured == [str(downloads)]
+
+
+def test_demo_calendars_contain_only_planner_events(tmp_path):
+    from study_planner import cli
+
+    cli.demo(str(tmp_path))
+
+    for calendar in tmp_path.glob("*.ics"):
+        text = calendar.read_text(encoding="utf-8")
+        assert "SUMMARY:Lecture" not in text
+        assert "SUMMARY:Part-time job" not in text
+        assert "Study" in text or "REST DAY" in text

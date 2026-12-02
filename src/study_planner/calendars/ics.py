@@ -24,4 +24,5 @@ class LocalICSCalendar(CalendarBackend):
             lines += [f"SUMMARY:{e.summary}", f"DESCRIPTION:{e.description.replace(chr(10), ' / ')}",
                       "END:VEVENT"]
         lines.append("END:VCALENDAR")
-        open(path, "w").write("\r\n".join(lines))
+        with open(path, "w", encoding="utf-8", newline="") as calendar_file:
+            calendar_file.write("\r\n".join(lines) + "\r\n")

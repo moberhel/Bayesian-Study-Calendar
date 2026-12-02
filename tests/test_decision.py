@@ -3,7 +3,7 @@ from study_planner.inference import BayesNet
 from study_planner.decision import decide, utility
 from study_planner.simulation import plan
 from study_planner.calendars import LocalICSCalendar, HOURS
-from study_planner.scenarios import make_students, add_existing_commitments, TODAY, EXAM
+from study_planner.scenarios import make_students, TODAY, EXAM
 
 bn = BayesNet()
 
@@ -19,7 +19,6 @@ def ev(d1, d2, d3, quiz="OK", days="Some", stress="Low"):
 def run_plan(name):
     student = make_students()[name]
     cal = LocalICSCalendar()
-    add_existing_commitments(cal)
     return [r[3].best for r in plan(student, "Exam", EXAM, TODAY, cal, bn)]
 
 

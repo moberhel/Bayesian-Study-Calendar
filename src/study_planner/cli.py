@@ -16,8 +16,9 @@ from .model import (STATES, MASTERY_BY_NUM_HARD, QUIZ_GIVEN_MASTERY)
 from .inference import BayesNet
 from .decision import decide
 from .simulation import Student, plan
-from .calendars import LocalICSCalendar, HOURS
-from .scenarios import make_students, SNAPSHOTS, add_existing_commitments, TODAY, EXAM
+from .calendars import (LocalICSCalendar, HOURS, DEFAULT_AVAILABLE_FROM,
+                        DEFAULT_AVAILABLE_UNTIL)
+from .scenarios import make_students, SNAPSHOTS, TODAY, EXAM
 
 BAR = "=" * 78
 
@@ -27,6 +28,15 @@ def parse_date(value: str) -> dt.date:
         return dt.date.fromisoformat(value)
     except ValueError as exc:
         raise argparse.ArgumentTypeError("date must use YYYY-MM-DD format") from exc
+
+
+def parse_time(value: str) -> dt.time:
+    if not re.fullmatch(r"\d{2}:\d{2}", value):
+        raise argparse.ArgumentTypeError("time must use HH:MM (24-hour) format")
+    try:
+        return dt.time.fromisoformat(value)
+    except ValueError as exc:
+        raise argparse.ArgumentTypeError("time must use HH:MM (24-hour) format") from exc
 
 
 def _windows_downloads_dir() -> Path:
@@ -145,7 +155,6 @@ def demo(out_dir: str) -> None:
     summary = {}
     for name, student in make_students().items():
         cal = LocalICSCalendar()
-        add_existing_commitments(cal)
         rows = plan(student, "CS Exam", EXAM, TODAY, cal, bn)
         path = os.path.join(out_dir, f"{name.split()[0].lower()}.ics")
         cal.export(path)
@@ -203,7 +212,8 @@ def plan_for_user(args) -> None:
         stress_points,
     )
     cal = google_calendar(args) if args.calendar == "google" else LocalICSCalendar()
-    rows = plan(student, args.exam_name, exam, start, cal, BayesNet())
+    rows = plan(student, args.exam_name, exam, start, cal, BayesNet(),
+                available_from=args.available_from, available_until=args.available_until)
 
     if args.calendar == "ics":
         output = Path(args.out) if args.out else _writable_downloads_dir() / "study-plan.ics"
@@ -235,12 +245,18 @@ def main(argv: list[str] | None = None) -> None:
                    help="current stress level")
     p.add_argument("--calendar", choices=("ics", "google"), default="ics")
     p.add_argument("--out", help="output path for --calendar ics (default: Downloads/study-plan.ics)")
+    p.add_argument("--available-from", type=parse_time, default=DEFAULT_AVAILABLE_FROM,
+                   metavar="HH:MM", help="usual daily availability start (default: 08:00)")
+    p.add_argument("--available-until", type=parse_time, default=DEFAULT_AVAILABLE_UNTIL,
+                   metavar="HH:MM", help="usual daily availability end (default: 22:00)")
     p.add_argument("--credentials", default="credentials.json",
                    help="Google OAuth client credentials JSON")
     p.add_argument("--token", default="token.json", help="path for the local OAuth token")
     p.add_argument("--calendar-id", default="primary")
     p.add_argument("--timezone", default="America/Vancouver")
     args = ap.parse_args(argv)
+    if args.cmd == "plan" and args.available_from >= args.available_until:
+        ap.error("--available-until must be later than --available-from")
     if args.cmd == "demo":
         demo(str(Path(args.out) if args.out else _writable_downloads_dir()))
     elif args.cmd == "plan":

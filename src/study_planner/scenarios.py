@@ -2,7 +2,6 @@
 from __future__ import annotations
 import datetime as dt
 from .simulation import Student
-from .calendars.base import Event, CalendarBackend
 
 TODAY = dt.date.today()
 EXAM = TODAY + dt.timedelta(days=8)
@@ -28,12 +27,3 @@ SNAPSHOTS = {
     "Advanced but burnt out, 4 days to exam":
         dict(Diff1="Easy", Diff2="Easy", Diff3="Easy", Quiz="Good", DaysLeft="Some", Stress="High"),
 }
-
-
-def add_existing_commitments(cal: CalendarBackend, start: dt.date = TODAY, end: dt.date = EXAM) -> None:
-    """A lecture (10-12) and a part-time job (15-17) every day, so the scheduler must work around them."""
-    for i in range((end - start).days):
-        day = start + dt.timedelta(days=i)
-        at = lambda h: dt.datetime.combine(day, dt.time(h))
-        cal.insert(Event("Lecture", at(10), at(12)))
-        cal.insert(Event("Part-time job", at(15), at(17)))
