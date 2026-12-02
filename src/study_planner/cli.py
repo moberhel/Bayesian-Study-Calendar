@@ -39,6 +39,13 @@ def parse_time(value: str) -> dt.time:
         raise argparse.ArgumentTypeError("time must use HH:MM (24-hour) format") from exc
 
 
+def parse_name(value: str) -> str:
+    name = value.strip()
+    if not name:
+        raise argparse.ArgumentTypeError("name must not be blank")
+    return name
+
+
 def _windows_downloads_dir() -> Path:
     from ctypes import wintypes
 
@@ -207,7 +214,11 @@ def plan_for_user(args) -> None:
     stress_points = {"Low": 1.0, "High": 3.0}[args.stress]
     student = Student(
         "you",
-        {"Concept 1": args.diff1, "Concept 2": args.diff2, "Concept 3": args.diff3},
+        {
+            args.concept1_name: args.diff1,
+            args.concept2_name: args.diff2,
+            args.concept3_name: args.diff3,
+        },
         progress,
         stress_points,
     )
@@ -235,8 +246,12 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--exam-date", required=True, type=parse_date, help="exam date in YYYY-MM-DD format")
     p.add_argument("--start-date", default=dt.date.today(), type=parse_date,
                    help="first day to plan (default: today), YYYY-MM-DD")
-    p.add_argument("--exam-name", default="Exam")
+    p.add_argument("--exam-name", default="Exam", type=parse_name)
     for index in range(1, 4):
+        p.add_argument(
+            f"--concept{index}-name", default=f"Concept {index}", type=parse_name,
+            metavar="NAME", help=f"name of concept {index}",
+        )
         p.add_argument(f"--diff{index}", required=True, choices=("Easy", "Hard"),
                        help=f"difficulty of concept {index}")
     p.add_argument("--quiz", required=True, choices=("Poor", "OK", "Good"),
@@ -257,6 +272,10 @@ def main(argv: list[str] | None = None) -> None:
     args = ap.parse_args(argv)
     if args.cmd == "plan" and args.available_from >= args.available_until:
         ap.error("--available-until must be later than --available-from")
+    if args.cmd == "plan" and len({
+        args.concept1_name, args.concept2_name, args.concept3_name,
+    }) != 3:
+        ap.error("concept names must be unique")
     if args.cmd == "demo":
         demo(str(Path(args.out) if args.out else _writable_downloads_dir()))
     elif args.cmd == "plan":

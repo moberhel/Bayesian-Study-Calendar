@@ -28,8 +28,11 @@ def test_plan_command_accepts_user_inputs_and_writes_ics(tmp_path, capsys):
         "--start-date", "2026-11-12",
         "--exam-date", "2026-11-14",
         "--exam-name", "CS Exam",
+        "--concept1-name", "Bayes Nets",
         "--diff1", "Hard",
+        "--concept2-name", "Inference",
         "--diff2", "Easy",
+        "--concept3-name", "Utility",
         "--diff3", "Hard",
         "--quiz", "Poor",
         "--stress", "Low",
@@ -43,7 +46,7 @@ def test_plan_command_accepts_user_inputs_and_writes_ics(tmp_path, capsys):
     assert text.count("BEGIN:VEVENT") == 2
     assert "DTSTART:20261112T180000" in text
     assert "DTEND:20261112T210000" in text
-    assert "CS Exam" in text
+    assert "Bayes Nets, Utility [CS Exam]" in text
     assert "expected utilities:" in result
     assert "2026-11-12" in result and "2026-11-13" in result
 
@@ -69,6 +72,27 @@ def test_plan_rejects_reversed_availability_window(capsys):
 
     assert exc.value.code == 2
     assert "--available-until must be later" in capsys.readouterr().err
+
+
+def test_plan_rejects_duplicate_concept_names(capsys):
+    import pytest
+
+    with pytest.raises(SystemExit) as exc:
+        main([
+            "plan",
+            "--start-date", "2026-11-12",
+            "--exam-date", "2026-11-14",
+            "--diff1", "Hard",
+            "--diff2", "Easy",
+            "--diff3", "Hard",
+            "--quiz", "Poor",
+            "--stress", "Low",
+            "--concept1-name", "Same",
+            "--concept2-name", "Same",
+        ])
+
+    assert exc.value.code == 2
+    assert "concept names must be unique" in capsys.readouterr().err
 
 
 def test_downloads_folder_uses_linux_xdg_setting(tmp_path, monkeypatch):
