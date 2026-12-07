@@ -145,3 +145,87 @@ docs/             network diagram, parameter reference
   (or the first concept if none are Hard), not allocated per concept.
 - The default dates for the four-scenario demo are relative to the day it is run. `examples/` files
   are captured sample outputs, not refreshed automatically.
+
+## Project Status
+
+**Status: feature-complete for the final-project scope.** The core system, exact inference, decision
+model, CLI, offline calendar export, dynamic demo, documentation, and automated tests are complete.
+
+### Completed features
+
+- Ten-variable Bayesian network with ten-node structure and conditional probability tables.
+- Exact variable-elimination inference with a brute-force enumeration checker.
+- Daily expected-utility decisions over intense, moderate, light, and rest actions.
+- Handcrafted student simulator and four demonstration scenarios.
+- Conflict-aware calendar scheduling, custom availability windows, rest days, and ICS export.
+- Google Calendar backend with OAuth support and mocked API coverage.
+- Custom concept and exam names, Windows/Linux Downloads-folder support, and CLI validation.
+- Captured demonstration output and sample `.ics` calendars.
+
+### Known issues and remaining work
+
+- Google Calendar needs a real-account smoke test; OAuth, permissions, quotas, and live behavior
+  are not guaranteed despite passing mocked request tests.
+- The student simulator and all CPT parameters are illustrative rather than empirically trained.
+- The scheduler is greedy and can schedule consecutive intense days or extended rest periods.
+- The report models three concepts as one difficulty/evidence set rather than optimizing per concept.
+
+No confirmed blocking software bugs are outstanding. The implementation is expected to be stable
+for offline and test usage.
+
+## Testing and Verification
+
+Run the complete suite:
+
+```bash
+pip install -e ".[dev]"
+pytest -q
+```
+
+The suite contains 42 tests. It verifies CPT normalization and shapes, network topology, exact
+inference against brute-force results, posterior behavior, expected-utility argmax decisions,
+stress-weight and difficulty invariants, daily plan length and determinism, calendar availability
+and conflict handling, ICS parsing, CLI inputs and validation, Downloads-folder behavior, and
+mocked Google Calendar request construction.
+
+Representative test data includes:
+
+- Student evidence combining Easy/Hard concept difficulties, Poor/OK/Good quiz states,
+  Few/Some/Many days left, and Low/High stress.
+- Eight-day simulated plans for struggling, advanced, mixed, and anxious-advanced students.
+- Busy calendar events at 10:00–12:00 and 15:00–17:00.
+- Custom availability from 17:00–21:00 and intentionally invalid availability windows.
+- Mocked all-day and timed Google Calendar API responses.
+
+The pass/fail criterion is `pytest -q`: no test failures and a zero exit status. The expected
+result in the final implementation is **42 passed**. The latest completed run passed all 42 tests.
+See [`examples/demo_output.txt`](examples/demo_output.txt) for captured model and scenario output.
+
+## Report
+
+The final project report is provided as [`docs/final_report.pdf`](docs/final_report.pdf), with an
+editable Markdown source in [`docs/final_report.md`](docs/final_report.md). It documents features,
+model design, test cases and data, results, limitations, and discussion.
+
+## Results and Discussion
+
+The results match the intended Bayesian/utility behavior. Difficulty evidence shifts posterior
+mastery toward low and changes the selected action from Moderate3h to Intense5h after two or more
+hard concepts. High current stress and a larger stress penalty reduce study intensity, as the
+utility cost of future stress becomes more important. The struggling scenario receives substantially
+more study (25 hours) than the advanced scenario (6 hours), while mixed and anxious students receive
+intermediate schedules.
+
+These patterns are interpretable with course concepts: exact posterior inference integrates noisy
+quiz evidence with concept difficulty, and expected utility balances an expected grade term against
+future-stress probability. The unusual-looking rest behavior for advanced students is expected
+because their posterior mastery is already high and additional study has diminishing grade benefit.
+Likewise, the stressed student's Intense5h decision close to the exam is driven by the high cramming
+stress term and the utility tradeoff encoded in the handcrafted CPT.
+
+Potential improvements include fitting CPT parameters from real longitudinal data, replacing
+handcrafted tuning with Bayesian parameter estimation or cross-validation, adding constraints for
+maximum consecutive intense days and minimum review, and optimizing over the full remaining
+schedule instead of making a greedy one-day decision. The simulator could also use
+individualized recovery and forgetting models. Google Calendar should receive a live-account
+authorization and scheduling smoke test before production use.
